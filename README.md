@@ -45,7 +45,7 @@ Also included: Unicode Braille TUI (`bin/reality-shader-forge-tui`) with termina
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/reality-shader-forge.git
+git clone https://github.com/NullAITech/reality-shader-forge.git
 cd reality-shader-forge
 python3 server.py --port 8134
 ```
@@ -56,7 +56,7 @@ Verify service health:
 curl -s http://127.0.0.1:8134/health
 ```
 
-On ZothOS v3.4.0 workstations, `reality-shader-forge` and `reality-shader-forge-tui` are installed on the system `PATH` and connect to the Zoth Studio v2 dossier (`https://zoth.nullai.tech/tools/reality-shader-forge`) over loopback `127.0.0.1:8134`.
+On ZothOS v3.4.0 workstations, `reality-shader-forge` and `reality-shader-forge-tui` are installed on the system `PATH` and connect to the Zoth Studio v2 dossier (`https://zoth.tech/tools/reality-shader-forge`) over loopback `127.0.0.1:8134`.
 
 ## Architecture
 
@@ -133,4 +133,4 @@ Zoth Reality Shader & Theme Forge is 100% free and open-source with zero paywall
 
 ## License & Attribution
 
-Engineered by **Neal Frazier Tech (`@1nc0gn30`) • NullAI Platform** ([https://nullai.tech](https://nullai.tech)) • [GitHub Repository](https://github.com/1nc0gn30/reality-shader-forge). Released under the [MIT License](LICENSE).
+Engineered by **Neal Frazier Tech (`@1nc0gn30`) • NullAI Platform** ([https://nullai.tech](https://nullai.tech)) • [GitHub Repository](https://github.com/NullAITech/reality-shader-forge). Released under the [MIT License](LICENSE).
